@@ -42,3 +42,4 @@ Add your entry at the bottom of the table using the format below. Do not modify 
 
 | Kustuv De | [@Vutsuk](https://github.com/Vutsuk) | "Financial Regret Detector" – Smart Spending Accountability
 Detect spending patterns that users repeatedly regret (e.g., frequent late-night food orders or unused subscriptions) and identify potential money leaks. |
+| Pratham Makwana | [@pdmakwana2010](https://github.com/pdmakwana2010) | Automated monthly reminders to log savings and track target progress |
